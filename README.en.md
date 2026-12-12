@@ -69,4 +69,4 @@ The full write-ups are in Portuguese.
 
 ## Contact
 
-Instagram: [@luanmenezes.ia](https://www.instagram.com/luanmenezes.ia)
+Instagram: [@luanmenezes.ai](https://www.instagram.com/luanmenezes.ai)

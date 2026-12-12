@@ -67,4 +67,4 @@ Meu trabalho é **orquestração**. Eu dirijo um time de agentes de IA especiali
 
 ## Contato
 
-Instagram: [@luanmenezes.ia](https://www.instagram.com/luanmenezes.ia)
+Instagram: [@luanmenezes.ai](https://www.instagram.com/luanmenezes.ai)
